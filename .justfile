@@ -2,6 +2,7 @@
 # deactivate
 
 set windows-shell := ["pwsh", "-c"]
+set default-list := true
 
 build:
     zensical build
